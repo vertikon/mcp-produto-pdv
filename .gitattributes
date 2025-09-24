@@ -1,0 +1,25 @@
+﻿# Auto detect text files
+* text=auto
+
+# Unix files (LF)
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.go text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+Dockerfile text eol=lf
+Makefile text eol=lf
+
+# Windows files (CRLF)
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binary files
+*.exe binary
+*.dll binary
+*.png binary
+*.jpg binary
+*.zip binary
